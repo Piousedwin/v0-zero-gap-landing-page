@@ -9,14 +9,19 @@ import { Footer } from "@/components/footer"
 
 function GoldBanner() {
   return (
-    <section className="bg-primary px-6 py-10">
-      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
-        <p className="font-serif text-xl font-bold text-primary-foreground md:text-2xl">
-          Zero gaps. Zero limits.
-        </p>
+    <section className="bg-primary px-6 py-12">
+      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-6 text-center md:flex-row md:text-left">
+        <div>
+          <p className="font-serif text-2xl font-bold text-primary-foreground md:text-3xl">
+            Zero gaps. Zero limits.
+          </p>
+          <p className="mt-1 text-base text-primary-foreground/70">
+            Personalised learning for every student, every subject, every pace.
+          </p>
+        </div>
         <div className="flex items-center gap-6">
           {["50K+ Learners", "200+ Courses", "30+ Languages"].map((item) => (
-            <span key={item} className="text-xs font-semibold uppercase tracking-wider text-primary-foreground/80">
+            <span key={item} className="text-sm font-semibold text-primary-foreground/90">
               {item}
             </span>
           ))}
