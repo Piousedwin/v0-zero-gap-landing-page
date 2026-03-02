@@ -42,14 +42,17 @@ const features = [
 export function Features() {
   return (
     <section id="features" className="relative px-6 py-24 md:py-32">
+      {/* Gold decorative line */}
+      <div className="mx-auto mb-16 h-px w-32 bg-primary/40" />
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-widest text-primary">
+          <span className="inline-block rounded-full bg-primary/15 px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-primary">
             Features
           </span>
-          <h2 className="mt-3 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
-            Everything You Need to Learn Without Limits
+          <h2 className="mt-4 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
+            Everything You Need to{" "}
+            <span className="text-primary">Learn Without Limits</span>
           </h2>
           <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
             From adaptive coursework to collaborative tools, ZeroGap gives students and
@@ -62,9 +65,11 @@ export function Features() {
           {features.map((f) => (
             <div
               key={f.title}
-              className="group rounded-xl border border-border bg-card p-8 transition-all hover:border-primary/40 hover:bg-card/80"
+              className="group relative overflow-hidden rounded-xl border border-border bg-card p-8 transition-all hover:border-primary/60 hover:shadow-lg hover:shadow-primary/5"
             >
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
+              {/* Gold top accent bar */}
+              <div className="absolute top-0 left-0 h-1 w-full bg-primary/0 transition-all group-hover:bg-primary" />
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/15 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                 <f.icon className="h-6 w-6" />
               </div>
               <h3 className="font-serif text-lg font-semibold text-card-foreground">{f.title}</h3>

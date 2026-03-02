@@ -26,14 +26,16 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="px-6 py-24 md:py-32">
+    <section id="testimonials" className="relative px-6 py-24 md:py-32">
+      <div className="mx-auto mb-16 h-px w-32 bg-primary/40" />
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-widest text-primary">
+          <span className="inline-block rounded-full bg-primary/15 px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-primary">
             Testimonials
           </span>
-          <h2 className="mt-3 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
-            Trusted by Learners and Educators Worldwide
+          <h2 className="mt-4 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
+            Trusted by Learners and{" "}
+            <span className="text-primary">Educators Worldwide</span>
           </h2>
         </div>
 
@@ -41,7 +43,7 @@ export function Testimonials() {
           {testimonials.map((t) => (
             <div
               key={t.name}
-              className="flex flex-col justify-between rounded-xl border border-border bg-card p-8"
+              className="flex flex-col justify-between rounded-xl border border-border bg-card p-8 transition-all hover:border-primary/40"
             >
               {/* Stars */}
               <div>

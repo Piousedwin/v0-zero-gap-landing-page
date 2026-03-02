@@ -53,11 +53,11 @@ export function Pricing() {
     <section id="pricing" className="px-6 py-24 md:py-32">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-widest text-primary">
+          <span className="inline-block rounded-full bg-primary/15 px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-primary">
             Pricing
           </span>
-          <h2 className="mt-3 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
-            Simple, Transparent Pricing
+          <h2 className="mt-4 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
+            Simple, <span className="text-primary">Transparent</span> Pricing
           </h2>
           <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
             Start free and scale as you grow. No hidden fees, cancel any time.
@@ -68,10 +68,10 @@ export function Pricing() {
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className={`relative flex flex-col rounded-xl border p-8 ${
+              className={`relative flex flex-col rounded-xl border p-8 transition-all ${
                 plan.highlighted
-                  ? "border-primary bg-card shadow-lg shadow-primary/5"
-                  : "border-border bg-card"
+                  ? "border-primary bg-card shadow-xl shadow-primary/10"
+                  : "border-border bg-card hover:border-primary/40"
               }`}
             >
               {plan.highlighted && (
@@ -101,10 +101,10 @@ export function Pricing() {
               </ul>
 
               <Button
-                className={`mt-8 w-full ${
+                className={`mt-8 w-full font-semibold ${
                   plan.highlighted
-                    ? "bg-primary text-primary-foreground hover:bg-primary/90"
-                    : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
+                    ? "bg-primary text-primary-foreground hover:bg-[#D4B94A] shadow-lg shadow-primary/20"
+                    : "border border-primary/30 bg-transparent text-primary hover:bg-primary/10"
                 }`}
               >
                 {plan.cta}

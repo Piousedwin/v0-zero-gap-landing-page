@@ -15,14 +15,14 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-md">
+    <header className="fixed top-0 left-0 right-0 z-50 border-b border-primary/20 bg-background/90 backdrop-blur-md">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         {/* Brand */}
         <a href="#" className="flex items-baseline gap-0">
-          <span className="font-serif text-2xl font-bold tracking-tight text-foreground">
+          <span className="font-serif text-2xl font-bold tracking-tight text-primary">
             zerogap
           </span>
-          <span className="ml-1 text-sm font-medium text-primary">learning</span>
+          <span className="ml-1 text-sm font-medium text-foreground/70">learning</span>
         </a>
 
         {/* Desktop links */}
@@ -31,7 +31,7 @@ export function Navbar() {
             <li key={link.label}>
               <a
                 href={link.href}
-                className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
               >
                 {link.label}
               </a>
@@ -67,7 +67,7 @@ export function Navbar() {
               <li key={link.label}>
                 <a
                   href={link.href}
-                  className="text-base font-medium text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-base font-medium text-muted-foreground transition-colors hover:text-primary"
                   onClick={() => setMobileOpen(false)}
                 >
                   {link.label}
