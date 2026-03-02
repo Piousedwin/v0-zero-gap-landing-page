@@ -50,16 +50,16 @@ const plans = [
 
 export function Pricing() {
   return (
-    <section id="pricing" className="px-6 py-24 md:py-32">
-      <div className="mx-auto max-w-7xl">
+    <section id="pricing" className="bg-card px-6 py-24 md:py-32">
+      <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="inline-block rounded-full bg-primary/15 px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-primary">
+          <span className="text-xs font-semibold uppercase tracking-widest text-primary">
             Pricing
           </span>
-          <h2 className="mt-4 text-balance font-serif text-3xl font-bold text-foreground md:text-5xl">
-            Simple, <span className="text-primary">Transparent</span> Pricing
+          <h2 className="mt-3 text-balance font-serif text-3xl font-bold text-foreground md:text-4xl">
+            Simple, transparent pricing
           </h2>
-          <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-4 text-base leading-relaxed text-muted-foreground">
             Start free and scale as you grow. No hidden fees, cancel any time.
           </p>
         </div>
@@ -68,10 +68,10 @@ export function Pricing() {
           {plans.map((plan) => (
             <div
               key={plan.name}
-              className={`relative flex flex-col rounded-xl border p-8 transition-all ${
+              className={`relative flex flex-col rounded-xl border p-8 ${
                 plan.highlighted
-                  ? "border-primary bg-card shadow-xl shadow-primary/10"
-                  : "border-border bg-card hover:border-primary/40"
+                  ? "border-primary bg-background shadow-md"
+                  : "border-border bg-background"
               }`}
             >
               {plan.highlighted && (
@@ -80,11 +80,11 @@ export function Pricing() {
                 </span>
               )}
 
-              <h3 className="font-serif text-xl font-bold text-card-foreground">{plan.name}</h3>
+              <h3 className="font-serif text-lg font-bold text-foreground">{plan.name}</h3>
               <div className="mt-4 flex items-baseline gap-1">
                 <span className="font-serif text-4xl font-bold text-foreground">{plan.price}</span>
                 {plan.period && (
-                  <span className="text-base text-muted-foreground">{plan.period}</span>
+                  <span className="text-sm text-muted-foreground">{plan.period}</span>
                 )}
               </div>
               <p className="mt-2 text-sm text-muted-foreground">{plan.description}</p>
@@ -92,19 +92,19 @@ export function Pricing() {
               <ul className="mt-8 flex flex-1 flex-col gap-3">
                 {plan.features.map((feature) => (
                   <li key={feature} className="flex items-start gap-3">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
                       <Check className="h-3 w-3" />
                     </span>
-                    <span className="text-sm text-card-foreground">{feature}</span>
+                    <span className="text-sm text-foreground">{feature}</span>
                   </li>
                 ))}
               </ul>
 
               <Button
-                className={`mt-8 w-full font-semibold ${
+                className={`mt-8 w-full text-sm font-semibold ${
                   plan.highlighted
-                    ? "bg-primary text-primary-foreground hover:bg-[#D4B94A] shadow-lg shadow-primary/20"
-                    : "border border-primary/30 bg-transparent text-primary hover:bg-primary/10"
+                    ? "bg-primary text-primary-foreground hover:bg-primary/90"
+                    : "border border-border bg-transparent text-foreground hover:bg-muted"
                 }`}
               >
                 {plan.cta}
