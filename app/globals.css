@@ -3,40 +3,40 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* ZeroGap Learning — dark charcoal + mustard gold palette */
+/* ZeroGap Learning — warm gray + mustard gold minimalist palette */
 :root {
-  --background: #2D2D2D;
-  --foreground: #F5F3EF;
-  --card: #363636;
-  --card-foreground: #F5F3EF;
-  --popover: #363636;
-  --popover-foreground: #F5F3EF;
+  --background: #F7F5F0;
+  --foreground: #2D2D2D;
+  --card: #FFFFFF;
+  --card-foreground: #2D2D2D;
+  --popover: #FFFFFF;
+  --popover-foreground: #2D2D2D;
   --primary: #C4A935;
   --primary-foreground: #2D2D2D;
-  --secondary: #3E3E3E;
-  --secondary-foreground: #F5F3EF;
-  --muted: #3E3E3E;
-  --muted-foreground: #B5B0A8;
+  --secondary: #EDEBE5;
+  --secondary-foreground: #2D2D2D;
+  --muted: #EDEBE5;
+  --muted-foreground: #78756D;
   --accent: #C4A935;
   --accent-foreground: #2D2D2D;
   --destructive: #D94F4F;
-  --destructive-foreground: #F5F3EF;
-  --border: #4A4A4A;
-  --input: #4A4A4A;
+  --destructive-foreground: #FFFFFF;
+  --border: #E0DDD5;
+  --input: #E0DDD5;
   --ring: #C4A935;
   --chart-1: #C4A935;
   --chart-2: #B5B0A8;
   --chart-3: #4A4A1A;
   --chart-4: #D4B94A;
   --chart-5: #8A8570;
-  --radius: 0.625rem;
-  --sidebar: #2D2D2D;
-  --sidebar-foreground: #F5F3EF;
+  --radius: 0.5rem;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #2D2D2D;
   --sidebar-primary: #C4A935;
   --sidebar-primary-foreground: #2D2D2D;
-  --sidebar-accent: #3E3E3E;
-  --sidebar-accent-foreground: #F5F3EF;
-  --sidebar-border: #4A4A4A;
+  --sidebar-accent: #EDEBE5;
+  --sidebar-accent-foreground: #2D2D2D;
+  --sidebar-border: #E0DDD5;
   --sidebar-ring: #C4A935;
 }
 
